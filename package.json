@@ -1,0 +1,33 @@
+{
+  "name": "react-new-year-railway-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Build a winter model railway and embed a New Year train ride with your own station greetings.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "lucide-react": "1.62.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.187.0",
+    "@vitejs/plugin-react": "6.0.1",
+    "typescript": "5.9.3",
+    "vite": "8.3.8"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="./railway-icon.png" type="image/png">
+  <title>New Year Railway · HTML demo</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #243a33; background: #e9eee9; font: 16px/1.5 system-ui, sans-serif; }
+    main { max-width: 1050px; margin: auto; padding: 24px 16px 40px; }
+    h1 { font-size: 1.4rem; margin: 0 0 7px; }
+    details { margin: 12px 0; }
+    summary { cursor: pointer; }
+    #narrow:checked ~ #demo-railway { max-width: 360px; margin-inline: auto; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>New Year Railway on a sample site</h1>
+    <input id="narrow" type="checkbox">
+    <label for="narrow">Narrow container</label>
+    <details>
+      <summary>Open a section on the host page</summary>
+      <p>This text belongs to the host page.</p>
+    </details>
+    <div id="demo-railway"></div>
+    <p id="receipt" role="status">Waiting for the first arrival.</p>
+  </main>
+  <script>
+    document.addEventListener('new-year-railway:arrival', event => {
+      document.getElementById('receipt').textContent = 'The host received an arrival at “' + event.detail.station + '”.'
+    })
+  </script>
+  <script defer src="./new-year-railway.js" data-target="#demo-railway"></script>
+</body>
+</html>
